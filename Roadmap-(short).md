@@ -18,8 +18,8 @@ This will allow everyone to create a custom setup tailored for their project.
 Sharing a planter Config should be available in the future. This way, everyone using the CLI can see how others structure their React project. 
 
 Some bullet points:  
-- custom component file structure (not parent folders, but the files) 
-- custom state location and folder structure 
+- custom component file structure (not parent folders, but the files)  ----- DONE in v1.0.0    
+- custom state location and folder structure   ----- DONE in v1.0.0    
 - a repository of planter Config files 
-- an install function, to install from a Config file 
+- an install function, to install from a Config file   ----- DONE in v1.0.9    
 
