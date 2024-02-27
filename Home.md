@@ -5,7 +5,7 @@ Have a look @ the roadmap and how to contribute to this repository.
 ***
 
 
-Changelog v1.1.8: 
+Latest changelog v1.1.8: 
 
 Added Tailwind to packages (React).     
 Fix early start of MockServiceWorker (React).    
